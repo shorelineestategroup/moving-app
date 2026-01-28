@@ -1,0 +1,51 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Firebase (DO NOT commit these - they contain API keys)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+
+# Build artifacts
+*.apk
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Platform specific
+android/.gradle
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Ephemeral
+macos/Flutter/ephemeral/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Test coverage
+coverage/
+
+# Backup files
+*.backup
+*.bak
+*.orig
